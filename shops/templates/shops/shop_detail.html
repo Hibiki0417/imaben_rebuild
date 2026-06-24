@@ -1,0 +1,15 @@
+<h1>店舗詳細</h1>
+
+
+  <div>
+    <h2>{{ shop.name }}</h2>
+    <p>営業状況：{{ shop.get_opening_status_display }}</p>
+    <p>在庫状況：{{ shop.get_stock_status_display }}</p>
+    <p>住所：{{ shop.address }}</p>
+    <p>店舗説明：{{shop.description}}</p>
+    <p>本日のメニュー：{{shop.today_menu}}
+    <p>今だけ情報：</p>
+    <p>更新日時：</p>
+  </div>
+
+<a href="{% url 'shops:shop_list' %}">店舗一覧へ戻る</a>
