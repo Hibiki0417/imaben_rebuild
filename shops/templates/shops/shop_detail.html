@@ -8,8 +8,12 @@
     <p>住所：{{ shop.address }}</p>
     <p>店舗説明：{{shop.description}}</p>
     <p>本日のメニュー：{{shop.today_menu}}
-    <p>今だけ情報：</p>
-    <p>更新日時：</p>
+
+  {% if shop.special_notice_enabled %}
+    <p>今だけ情報：{{ shop.special_notice }}</p>
+  {% endif %}
+
+    <p>最終更新日時：{{shop.updated_at}}</p>
   </div>
 
 <a href="{% url 'shops:shop_list' %}">店舗一覧へ戻る</a>
