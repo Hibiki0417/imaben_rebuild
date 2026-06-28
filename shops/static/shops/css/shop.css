@@ -1,0 +1,38 @@
+.shop-card {
+  width: 100%;
+  max-width: 320px; /* カードの最大幅 */
+  background-color: #ffffff;
+  border-radius: 12px; /* 角を丸くする */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* 柔らかい影をつける */
+  overflow: hidden; /* はみ出た画像をカード内に収める */
+  transition: transform 0.3s ease; /* ホバー時のアニメーション */
+  padding: 20px;
+  margin: 16px 0;
+}
+
+.btn {
+  /* ボタンの基本設定 */
+  display: inline-block;        /* ボタンとして幅や高さを適用可能にする */
+  text-decoration: none;        /* 下線を消す */
+  background-color: #3498db;    /* 背景色（青） */
+  color: #ffffff;               /* 文字色（白） */
+  padding: 12px 24px;           /* 余白（上下 左右） */
+  border-radius: 4px;           /* 角丸（数字が大きいほど丸くなる） */
+  font-weight: bold;            /* 文字を太字に */
+  transition: 0.3s;             /* マウスを乗せた時の変化をなめらかに */
+}
+
+/* マウスを乗せた（ホバーした）時のデザイン */
+.btn:hover {
+  background-color: #2980b9;    /* マウスを乗せた時の背景色（少し濃い青） */
+  cursor: pointer;              /* マウスのカーソルを指の形にする */
+}
+
+.special-notice {
+  background-color: #fff3cd;
+  border-left: 5px solid #f0ad4e;
+  padding: 12px 14px;
+  margin: 16px 0;
+  border-radius: 8px;
+  font-weight: bold;
+}

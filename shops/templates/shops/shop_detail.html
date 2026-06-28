@@ -1,19 +1,33 @@
-<h1>店舗詳細</h1>
+{% load static %} 
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8" /> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebApp</title>
+    <link href="{% static 'shops/css/shop.css' %}" rel="stylesheet">
+  </head>
+
+<body>
+
+  <h1>店舗詳細</h1>
 
 
-  <div>
-    <h2>{{ shop.name }}</h2>
-    <p>営業状況：{{ shop.get_opening_status_display }}</p>
-    <p>在庫状況：{{ shop.get_stock_status_display }}</p>
-    <p>住所：{{ shop.address }}</p>
-    <p>店舗説明：{{shop.description}}</p>
-    <p>本日のメニュー：{{shop.today_menu}}
+  <div class="shop-card">
+      <h2>{{ shop.name }}</h2>
+      <p>営業状況：{{ shop.get_opening_status_display }}</p>
+      <p>在庫状況：{{ shop.get_stock_status_display }}</p>
+      <p>住所：{{ shop.address }}</p>
+      <p>店舗説明：{{shop.description}}</p>
+      <p>本日のメニュー：{{shop.today_menu}}
 
-  {% if shop.special_notice_enabled %}
-    <p>今だけ情報：{{ shop.special_notice }}</p>
-  {% endif %}
+    {% if shop.special_notice_enabled %}
+      <div class="special-notice">今だけ情報：{{ shop.special_notice }}</div>
+    {% endif %}
 
-    <p>最終更新日時：{{shop.updated_at}}</p>
+      <p>最終更新日時：{{shop.updated_at}}</p>
   </div>
 
-<a href="{% url 'shops:shop_list' %}">店舗一覧へ戻る</a>
+  <a href="{% url 'shops:shop_list' %}" class="btn">店舗一覧へ戻る</a>
+</body>
