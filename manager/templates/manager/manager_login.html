@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><title>ログイン</title></head>
+<body>
+    <h2>ログイン</h2>
+    <form method="post">
+        {% csrf_token %} <!-- セキュリティ用トークン -->
+        {{ form.as_p }} <!-- ユーザー名とパスワードの入力欄を自動生成 -->
+        <button type="submit">ログイン</button>
+    </form>
+</body>
+</html>

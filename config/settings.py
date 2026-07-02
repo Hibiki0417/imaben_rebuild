@@ -28,6 +28,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'shops',
+    'manager',
 ]
 
 MIDDLEWARE = [
@@ -107,3 +108,7 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
+LOGIN_REDIRECT_URL ='shops:shop_list'
+
+
+LOGIN_URL = 'manager:manager_login'
