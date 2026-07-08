@@ -7,6 +7,6 @@ urlpatterns = [
     #shops
     path('shops/', include('shops.urls')),
 
-    #manger
+    #manager
     path('manager/', include('manager.urls')),
 ]

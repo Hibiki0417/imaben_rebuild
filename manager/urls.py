@@ -5,6 +5,6 @@ app_name = 'manager'
 
 urlpatterns = [
     path('login/', views.manager_login.as_view(), name="manager_login"),
-    #path('<int:pk>/', views.manager_admin, name='manager_admin'),
+    path('dashboard/', views.manager_dashboard.as_view(), name='dashboard'),
 
 ]
