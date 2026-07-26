@@ -1,6 +1,7 @@
 from django.db import models
+from django.contrib.auth.models import User
 
-# Create your models here.
+
 class Shop(models.Model):
 
     OPENING_STATUS = (
@@ -26,6 +27,8 @@ class Shop(models.Model):
     special_notice_enabled = models.BooleanField('今だけ情報公開',default=False)  #今だけ情報掲載ON/OFF
     special_notice = models.TextField('今だけ情報', blank=True)
     updated_at = models.DateTimeField('更新日時', auto_now=True)
+
+    account = models.OneToOneField(User,on_delete=models.CASCADE,related_name="shop",)
 
     class Meta:
         verbose_name = '店舗'
